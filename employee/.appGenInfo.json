@@ -1,0 +1,23 @@
+{
+  "generationParameters": {
+    "generationDate": "Fri Mar 13 2026 09:04:21 GMT+0000 (Coordinated Universal Time)",
+    "generatorPlatform": "SAP Business Application Studio",
+    "serviceType": "SAP System (ABAP On-Premise)",
+    "metadataFilename": "",
+    "serviceUrl": "http://practice:443/sap/opu/odata/sap/ZEMPDTL_702_SRV",
+    "appName": "employee",
+    "appTitle": "Employee Details",
+    "appDescription": "An SAP Fiori application.",
+    "appNamespace": "com.capgemini",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.145.0",
+    "enableEslint": false,
+    "enableTypeScript": false,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.20.4",
+    "template": "Basic V2",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```"
+  }
+}

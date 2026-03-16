@@ -1,0 +1,32 @@
+<mvc:View controllerName="com.capgemini.employee.controller.Main"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+    <Table id="empTable" items="{/EmpDtlSet}" mode="SingleSelect" itemPress="onItemPress">
+
+    <columns>
+    <Column id="c0"> <Text id="c0t1" text="Employee ID"></Text></Column>
+    <Column id="c1"> <Text id="c1t1" text="First Name"></Text></Column>
+    <Column id="c2"> <Text id="c2t1" text="Last Name"></Text></Column>
+    <Column id="c3"> <Text id="c3t1" text="Title"></Text></Column>
+    <Column id="c4"> <Text id="c4t1" text="City"></Text></Column>
+    </columns>
+    
+    <items>
+    <ColumnListItem id="cli1" type="Navigation">
+    <cells>
+    <Text id="cl1t0" text="{Empid}"></Text>
+    <Text id="cl1t1" text="{Firstname}"></Text>
+    <Text id="cl1t2" text="{Lastname}"></Text>
+    <Text id="cl1t3" text="{Title}"></Text>
+    <Text id="cl1t4" text="{City}"></Text>
+    </cells>
+    </ColumnListItem>
+    </items>
+
+    </Table>
+
+
+    
+    </Page>
+</mvc:View>
